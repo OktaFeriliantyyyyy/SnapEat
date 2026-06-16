@@ -1,0 +1,694 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E4E383E12FE03D7E00276294 /* Snap_EatApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4E383E02FE03D7E00276294 /* Snap_EatApp.swift */; };
+		E4E383E32FE03D7E00276294 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4E383E22FE03D7E00276294 /* ContentView.swift */; };
+		E4E383E52FE03D8000276294 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E4E383E42FE03D8000276294 /* Assets.xcassets */; };
+		E4E383E92FE03D8000276294 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E4E383E82FE03D8000276294 /* Preview Assets.xcassets */; };
+		E4E383F32FE03D8000276294 /* Snap_EatTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4E383F22FE03D8000276294 /* Snap_EatTests.swift */; };
+		E4E383FD2FE03D8000276294 /* Snap_EatUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4E383FC2FE03D8000276294 /* Snap_EatUITests.swift */; };
+		E4E383FF2FE03D8000276294 /* Snap_EatUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4E383FE2FE03D8000276294 /* Snap_EatUITestsLaunchTests.swift */; };
+		E4E384102FE03FAA00276294 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4E3840F2FE03FA500276294 /* HomeView.swift */; };
+		E4E384122FE03FB600276294 /* ResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4E384112FE03FB000276294 /* ResultView.swift */; };
+		E4E384142FE03FC500276294 /* VisionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4E384132FE03FC100276294 /* VisionService.swift */; };
+		E4E384182FE03FF200276294 /* NutritionResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4E384172FE03FE200276294 /* NutritionResponse.swift */; };
+		E4E3841C2FE0402D00276294 /* ImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4E3841B2FE0402900276294 /* ImagePicker.swift */; };
+		E4E3841E2FE04AFC00276294 /* MobileNetV2.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = E4E3841D2FE04AFC00276294 /* MobileNetV2.mlpackage */; };
+		E4E384202FE0FE2D00276294 /* File.txt in Resources */ = {isa = PBXBuildFile; fileRef = E4E3841F2FE0FE2D00276294 /* File.txt */; };
+		E4E384232FE0FE5600276294 /* FatSecretServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4E384222FE0FE5000276294 /* FatSecretServices.swift */; };
+		E4E384252FE1309800276294 /* NutritionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4E384242FE1308B00276294 /* NutritionCard.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E4E383EF2FE03D8000276294 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E4E383D52FE03D7E00276294 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E4E383DC2FE03D7E00276294;
+			remoteInfo = "Snap Eat";
+		};
+		E4E383F92FE03D8000276294 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E4E383D52FE03D7E00276294 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E4E383DC2FE03D7E00276294;
+			remoteInfo = "Snap Eat";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		E4E383DD2FE03D7E00276294 /* Snap Eat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Snap Eat.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E4E383E02FE03D7E00276294 /* Snap_EatApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Snap_EatApp.swift; sourceTree = "<group>"; };
+		E4E383E22FE03D7E00276294 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E4E383E42FE03D8000276294 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E4E383E62FE03D8000276294 /* Snap_Eat.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Snap_Eat.entitlements; sourceTree = "<group>"; };
+		E4E383E82FE03D8000276294 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		E4E383EE2FE03D8000276294 /* Snap EatTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Snap EatTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E4E383F22FE03D8000276294 /* Snap_EatTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Snap_EatTests.swift; sourceTree = "<group>"; };
+		E4E383F82FE03D8000276294 /* Snap EatUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Snap EatUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E4E383FC2FE03D8000276294 /* Snap_EatUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Snap_EatUITests.swift; sourceTree = "<group>"; };
+		E4E383FE2FE03D8000276294 /* Snap_EatUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Snap_EatUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		E4E3840F2FE03FA500276294 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		E4E384112FE03FB000276294 /* ResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultView.swift; sourceTree = "<group>"; };
+		E4E384132FE03FC100276294 /* VisionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionService.swift; sourceTree = "<group>"; };
+		E4E384172FE03FE200276294 /* NutritionResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutritionResponse.swift; sourceTree = "<group>"; };
+		E4E3841B2FE0402900276294 /* ImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePicker.swift; sourceTree = "<group>"; };
+		E4E3841D2FE04AFC00276294 /* MobileNetV2.mlpackage */ = {isa = PBXFileReference; lastKnownFileType = folder.mlpackage; path = MobileNetV2.mlpackage; sourceTree = "<group>"; };
+		E4E3841F2FE0FE2D00276294 /* File.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = File.txt; sourceTree = "<group>"; };
+		E4E384222FE0FE5000276294 /* FatSecretServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FatSecretServices.swift; sourceTree = "<group>"; };
+		E4E384242FE1308B00276294 /* NutritionCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutritionCard.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E4E383DA2FE03D7E00276294 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E4E383EB2FE03D8000276294 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E4E383F52FE03D8000276294 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E4E383D42FE03D7E00276294 = {
+			isa = PBXGroup;
+			children = (
+				E4E383DF2FE03D7E00276294 /* Snap Eat */,
+				E4E383F12FE03D8000276294 /* Snap EatTests */,
+				E4E383FB2FE03D8000276294 /* Snap EatUITests */,
+				E4E383DE2FE03D7E00276294 /* Products */,
+				E4E3841D2FE04AFC00276294 /* MobileNetV2.mlpackage */,
+			);
+			sourceTree = "<group>";
+		};
+		E4E383DE2FE03D7E00276294 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E4E383DD2FE03D7E00276294 /* Snap Eat.app */,
+				E4E383EE2FE03D8000276294 /* Snap EatTests.xctest */,
+				E4E383F82FE03D8000276294 /* Snap EatUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E4E383DF2FE03D7E00276294 /* Snap Eat */ = {
+			isa = PBXGroup;
+			children = (
+				E4E3840E2FE03DF200276294 /* Utilities */,
+				E4E3840D2FE03DE100276294 /* Models */,
+				E4E3840C2FE03DD400276294 /* Services */,
+				E4E3840B2FE03DC400276294 /* Views */,
+				E4E383E02FE03D7E00276294 /* Snap_EatApp.swift */,
+				E4E383E22FE03D7E00276294 /* ContentView.swift */,
+				E4E383E42FE03D8000276294 /* Assets.xcassets */,
+				E4E383E62FE03D8000276294 /* Snap_Eat.entitlements */,
+				E4E383E72FE03D8000276294 /* Preview Content */,
+			);
+			path = "Snap Eat";
+			sourceTree = "<group>";
+		};
+		E4E383E72FE03D8000276294 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				E4E383E82FE03D8000276294 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		E4E383F12FE03D8000276294 /* Snap EatTests */ = {
+			isa = PBXGroup;
+			children = (
+				E4E383F22FE03D8000276294 /* Snap_EatTests.swift */,
+			);
+			path = "Snap EatTests";
+			sourceTree = "<group>";
+		};
+		E4E383FB2FE03D8000276294 /* Snap EatUITests */ = {
+			isa = PBXGroup;
+			children = (
+				E4E383FC2FE03D8000276294 /* Snap_EatUITests.swift */,
+				E4E383FE2FE03D8000276294 /* Snap_EatUITestsLaunchTests.swift */,
+			);
+			path = "Snap EatUITests";
+			sourceTree = "<group>";
+		};
+		E4E3840B2FE03DC400276294 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E4E384242FE1308B00276294 /* NutritionCard.swift */,
+				E4E384112FE03FB000276294 /* ResultView.swift */,
+				E4E3840F2FE03FA500276294 /* HomeView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E4E3840C2FE03DD400276294 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				E4E384222FE0FE5000276294 /* FatSecretServices.swift */,
+				E4E384132FE03FC100276294 /* VisionService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		E4E3840D2FE03DE100276294 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E4E384172FE03FE200276294 /* NutritionResponse.swift */,
+				E4E3841F2FE0FE2D00276294 /* File.txt */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E4E3840E2FE03DF200276294 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				E4E3841B2FE0402900276294 /* ImagePicker.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E4E383DC2FE03D7E00276294 /* Snap Eat */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E4E384022FE03D8000276294 /* Build configuration list for PBXNativeTarget "Snap Eat" */;
+			buildPhases = (
+				E4E383D92FE03D7E00276294 /* Sources */,
+				E4E383DA2FE03D7E00276294 /* Frameworks */,
+				E4E383DB2FE03D7E00276294 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Snap Eat";
+			productName = "Snap Eat";
+			productReference = E4E383DD2FE03D7E00276294 /* Snap Eat.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E4E383ED2FE03D8000276294 /* Snap EatTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E4E384052FE03D8000276294 /* Build configuration list for PBXNativeTarget "Snap EatTests" */;
+			buildPhases = (
+				E4E383EA2FE03D8000276294 /* Sources */,
+				E4E383EB2FE03D8000276294 /* Frameworks */,
+				E4E383EC2FE03D8000276294 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E4E383F02FE03D8000276294 /* PBXTargetDependency */,
+			);
+			name = "Snap EatTests";
+			productName = "Snap EatTests";
+			productReference = E4E383EE2FE03D8000276294 /* Snap EatTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E4E383F72FE03D8000276294 /* Snap EatUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E4E384082FE03D8000276294 /* Build configuration list for PBXNativeTarget "Snap EatUITests" */;
+			buildPhases = (
+				E4E383F42FE03D8000276294 /* Sources */,
+				E4E383F52FE03D8000276294 /* Frameworks */,
+				E4E383F62FE03D8000276294 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E4E383FA2FE03D8000276294 /* PBXTargetDependency */,
+			);
+			name = "Snap EatUITests";
+			productName = "Snap EatUITests";
+			productReference = E4E383F82FE03D8000276294 /* Snap EatUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E4E383D52FE03D7E00276294 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					E4E383DC2FE03D7E00276294 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					E4E383ED2FE03D8000276294 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = E4E383DC2FE03D7E00276294;
+					};
+					E4E383F72FE03D8000276294 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = E4E383DC2FE03D7E00276294;
+					};
+				};
+			};
+			buildConfigurationList = E4E383D82FE03D7E00276294 /* Build configuration list for PBXProject "Snap Eat" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E4E383D42FE03D7E00276294;
+			productRefGroup = E4E383DE2FE03D7E00276294 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E4E383DC2FE03D7E00276294 /* Snap Eat */,
+				E4E383ED2FE03D8000276294 /* Snap EatTests */,
+				E4E383F72FE03D8000276294 /* Snap EatUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E4E383DB2FE03D7E00276294 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E4E383E92FE03D8000276294 /* Preview Assets.xcassets in Resources */,
+				E4E383E52FE03D8000276294 /* Assets.xcassets in Resources */,
+				E4E384202FE0FE2D00276294 /* File.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E4E383EC2FE03D8000276294 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E4E383F62FE03D8000276294 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E4E383D92FE03D7E00276294 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E4E384102FE03FAA00276294 /* HomeView.swift in Sources */,
+				E4E384122FE03FB600276294 /* ResultView.swift in Sources */,
+				E4E384252FE1309800276294 /* NutritionCard.swift in Sources */,
+				E4E3841C2FE0402D00276294 /* ImagePicker.swift in Sources */,
+				E4E383E32FE03D7E00276294 /* ContentView.swift in Sources */,
+				E4E384232FE0FE5600276294 /* FatSecretServices.swift in Sources */,
+				E4E384182FE03FF200276294 /* NutritionResponse.swift in Sources */,
+				E4E3841E2FE04AFC00276294 /* MobileNetV2.mlpackage in Sources */,
+				E4E383E12FE03D7E00276294 /* Snap_EatApp.swift in Sources */,
+				E4E384142FE03FC500276294 /* VisionService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E4E383EA2FE03D8000276294 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E4E383F32FE03D8000276294 /* Snap_EatTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E4E383F42FE03D8000276294 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E4E383FF2FE03D8000276294 /* Snap_EatUITestsLaunchTests.swift in Sources */,
+				E4E383FD2FE03D8000276294 /* Snap_EatUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E4E383F02FE03D8000276294 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E4E383DC2FE03D7E00276294 /* Snap Eat */;
+			targetProxy = E4E383EF2FE03D8000276294 /* PBXContainerItemProxy */;
+		};
+		E4E383FA2FE03D8000276294 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E4E383DC2FE03D7E00276294 /* Snap Eat */;
+			targetProxy = E4E383F92FE03D8000276294 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E4E384002FE03D8000276294 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E4E384012FE03D8000276294 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		E4E384032FE03D8000276294 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Snap Eat/Snap_Eat.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Snap Eat/Preview Content\"";
+				DEVELOPMENT_TEAM = C43Y9VGG52;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Snap Eat needs camera access to analyze food.";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.Snap-Eat";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Debug;
+		};
+		E4E384042FE03D8000276294 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Snap Eat/Snap_Eat.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Snap Eat/Preview Content\"";
+				DEVELOPMENT_TEAM = C43Y9VGG52;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Snap Eat needs camera access to analyze food.";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.Snap-Eat";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Release;
+		};
+		E4E384062FE03D8000276294 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C43Y9VGG52;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.Snap-EatTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Snap Eat.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Snap Eat";
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Debug;
+		};
+		E4E384072FE03D8000276294 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C43Y9VGG52;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.Snap-EatTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Snap Eat.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Snap Eat";
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Release;
+		};
+		E4E384092FE03D8000276294 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C43Y9VGG52;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.Snap-EatUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = "Snap Eat";
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Debug;
+		};
+		E4E3840A2FE03D8000276294 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C43Y9VGG52;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.Snap-EatUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = "Snap Eat";
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E4E383D82FE03D7E00276294 /* Build configuration list for PBXProject "Snap Eat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4E384002FE03D8000276294 /* Debug */,
+				E4E384012FE03D8000276294 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E4E384022FE03D8000276294 /* Build configuration list for PBXNativeTarget "Snap Eat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4E384032FE03D8000276294 /* Debug */,
+				E4E384042FE03D8000276294 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E4E384052FE03D8000276294 /* Build configuration list for PBXNativeTarget "Snap EatTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4E384062FE03D8000276294 /* Debug */,
+				E4E384072FE03D8000276294 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E4E384082FE03D8000276294 /* Build configuration list for PBXNativeTarget "Snap EatUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4E384092FE03D8000276294 /* Debug */,
+				E4E3840A2FE03D8000276294 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E4E383D52FE03D7E00276294 /* Project object */;
+}
